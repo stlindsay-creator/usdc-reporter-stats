@@ -5,6 +5,11 @@ $log = Join-Path $PSScriptRoot "nightly.log"
 function Write-Log($msg) { Add-Content -Path $log -Value $msg -Encoding utf8 }
 
 Write-Log "=== $(Get-Date -Format s)"
+
+# Separate private report (kept outside this repo); it logs to its own coverage.log.
+$coverage = Join-Path $PSScriptRoot "..\CoverageStats\run_coverage.ps1"
+if (Test-Path $coverage) { & $coverage; Write-Log "coverage report run (exit $LASTEXITCODE)" }
+
 # cmd /c keeps the programs' warning output (stderr) from being treated as PowerShell errors
 cmd /c "`"$PSScriptRoot\.venv\Scripts\python.exe`" `"$PSScriptRoot\calstats.py`" >> `"$log`" 2>&1"
 if ($LASTEXITCODE -ne 0) { Write-Log "counter failed (exit $LASTEXITCODE); nothing published"; exit 1 }
