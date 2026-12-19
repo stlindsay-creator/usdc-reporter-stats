@@ -14,7 +14,7 @@ Rules (agreed with Sherry, 2026-12-18):
   * "***", "Unavailable", "Standby" and blanks earn nothing.
   * Standby is tallied separately from the header (AM Standby / PM Standby).
   * Window: the last 10 business days (no weekends, no federal holidays), up to and
-    including today once it is past 8:30 pm, otherwise up to yesterday.
+    including today once it is past 8:10 pm, otherwise up to yesterday.
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ import pdfplumber
 CAL_ROOT = Path(r"D:\USDC Calendars Local")
 OUT = Path(__file__).resolve().parent / "docs" / "data.json"
 BUSINESS_DAYS = 10
-CUTOFF = dt.time(20, 30)
+CUTOFF = dt.time(20, 10)
 JUDGES: set[str] = set()
 MISDATED: list[str] = []
 

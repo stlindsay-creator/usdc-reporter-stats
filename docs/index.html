@@ -67,6 +67,7 @@
   .chips-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
   .chips-head span { font-size: 12px; color: var(--text-secondary); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
   .link { border: 0; background: none; color: var(--series-1); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 2px 4px; }
+  .link + .link { margin-left: 10px; }
   .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip {
     border: 1px solid var(--line); background: var(--surface-1); color: var(--text-primary);
@@ -146,7 +147,7 @@
       </div>
     </div>
     <div class="chips">
-      <div class="chips-head"><span>Show / hide names</span><button type="button" class="link" id="showAll">Show all</button></div>
+      <div class="chips-head"><span>Show / hide names</span><div><button type="button" class="link" id="hideAll">Hide all</button><button type="button" class="link" id="showAll">Show all</button></div></div>
       <div class="chip-list" id="chips"></div>
     </div>
     <div class="list" id="list" role="list"></div>
@@ -175,6 +176,7 @@
     const d = state.data;
     const card = $("#card");
     card.classList.toggle("mode-standby", state.mode === "standby");
+    $("#hideAll").hidden = state.mode !== "assignments";
     const key = state.mode === "assignments" ? "assignments" : "standby";
     const detailKey = state.mode === "assignments" ? "detail" : "standbyDetail";
     const unitFor = n => (state.mode === "assignments" ? "session" : "standby session") + (n === 1 ? "" : "s");
@@ -197,7 +199,7 @@
       : (a, b) => b[key] - a[key] || a.name.localeCompare(b.name));
     const max = Math.max(1, ...d.reporters.map(r => r[key]));
     const list = $("#list"); list.replaceChildren();
-    if (!rows.length) list.append(el("div", "empty", "All names are hidden. Use “Show all” to bring them back."));
+    if (!rows.length) list.append(el("div", "empty", "All names are hidden. Click names above to show them, or use “Show all”."));
 
     rows.forEach(r => {
       const v = r[key];
@@ -277,6 +279,7 @@
     render();
   });
   $("#showAll").onclick = () => { state.hidden.clear(); save(); render(); };
+  $("#hideAll").onclick = () => { state.data.reporters.forEach(r => state.hidden.add(r.name)); save(); render(); };
 
   function header(d) {
     const first = d.days[0].date, last = d.days[d.days.length - 1].date;
