@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Court Reporter Assignments</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f5f2;
+    --surface-1: #ffffff;
+    --surface-2: #f0efeb;
+    --line: #e4e2dc;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --text-tertiary: #8a8a8a;
+    --series-1: #257de0;
+    --series-1-soft: #dbe9fa;
+    --standby: #f2a600;
+    --standby-soft: #fcefd0;
+    --focus: #257de0;
+    --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #121212;
+      --surface-1: #191919;
+      --surface-2: #232323;
+      --line: #2e2e2e;
+      --text-primary: #efefef;
+      --text-secondary: #9c9c9c;
+      --text-tertiary: #7a7a7a;
+      --series-1: #338ced;
+      --series-1-soft: #1c2c40;
+      --standby: #d28e05;
+      --standby-soft: #3a2e12;
+      --focus: #338ced;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text-primary);
+    font: 15px/1.45 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { margin-bottom: 24px; }
+  .eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 6px 0 8px; font-weight: 650; letter-spacing: -.01em; }
+  .sub { color: var(--text-secondary); margin: 0; }
+  .sub strong { color: var(--text-primary); font-weight: 600; }
+
+  .card { background: var(--surface-1); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .seg { display: inline-flex; background: var(--surface-2); border-radius: 9px; padding: 3px; }
+  .seg button {
+    border: 0; background: transparent; color: var(--text-secondary); font: inherit; font-size: 14px; font-weight: 600;
+    padding: 6px 14px; border-radius: 7px; cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] { background: var(--surface-1); color: var(--text-primary); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+  button:focus-visible, .row:focus-visible, .chip:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .chips { padding: 12px 16px 14px; border-bottom: 1px solid var(--line); }
+  .chips-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .chips-head span { font-size: 12px; color: var(--text-secondary); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .link { border: 0; background: none; color: var(--series-1); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 2px 4px; }
+  .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    border: 1px solid var(--line); background: var(--surface-1); color: var(--text-primary);
+    font: inherit; font-size: 13px; padding: 4px 11px; border-radius: 999px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px; transition: background .12s, color .12s;
+  }
+  .chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--series-1); }
+  .chip[aria-pressed="false"] { color: var(--text-tertiary); background: var(--surface-2); text-decoration: line-through; }
+  .chip[aria-pressed="false"]::before { background: transparent; border: 1px solid var(--text-tertiary); }
+
+  .list { padding: 6px 0; }
+  .row { display: grid; grid-template-columns: 112px 1fr 40px 22px; align-items: center; gap: 12px; padding: 7px 16px; cursor: pointer; }
+  .row:hover { background: var(--surface-2); }
+  .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .track { position: relative; height: 22px; }
+  .bar { position: absolute; left: 0; top: 3px; bottom: 3px; background: var(--series-1); border-radius: 0 4px 4px 0; min-width: 2px; transition: width .35s cubic-bezier(.2,.7,.2,1); }
+  .mode-standby .bar { background: var(--standby); }
+  .val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
+  .zero .val { color: var(--text-tertiary); font-weight: 500; }
+  .caret { color: var(--text-tertiary); font-size: 12px; transition: transform .2s; text-align: center; }
+  .row[aria-expanded="true"] .caret { transform: rotate(90deg); }
+
+  .detail { padding: 4px 16px 16px 140px; display: none; }
+  .detail.open { display: block; }
+  .days { display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); gap: 4px; margin-bottom: 10px; }
+  .day { text-align: center; font-size: 11px; color: var(--text-secondary); }
+  .slots { display: grid; grid-template-rows: 1fr 1fr; gap: 2px; margin-top: 3px; }
+  .slot { height: 14px; border-radius: 3px; background: var(--surface-2); }
+  .slot.on { background: var(--series-1); }
+  .mode-standby .slot.on { background: var(--standby); }
+  .slot.nocal { background: repeating-linear-gradient(135deg, var(--surface-2) 0 3px, transparent 3px 6px); }
+  .legend-mini { font-size: 12px; color: var(--text-tertiary); margin: 0 0 8px; }
+  .entries { margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--text-secondary); columns: 2; column-gap: 24px; }
+  .entries li { break-inside: avoid; padding: 2px 0; }
+  .entries b { color: var(--text-primary); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+  .empty { padding: 28px 16px; text-align: center; color: var(--text-secondary); }
+  .hidden-note { padding: 10px 16px 14px; font-size: 13px; color: var(--text-tertiary); border-top: 1px solid var(--line); }
+
+  .tip {
+    position: fixed; pointer-events: none; z-index: 10; background: var(--text-primary); color: var(--surface-1);
+    padding: 6px 10px; border-radius: 8px; font-size: 13px; line-height: 1.3; opacity: 0; transition: opacity .1s;
+  }
+  .tip b { font-size: 15px; }
+
+  footer { margin-top: 22px; color: var(--text-secondary); font-size: 13px; }
+  footer p { margin: 6px 0; }
+  .warn { color: #b3570d; }
+  @media (prefers-color-scheme: dark) { .warn { color: #e9a15f; } }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 28px 12px 48px; }
+    h1 { font-size: 24px; }
+    .row { grid-template-columns: 84px 1fr 34px 16px; gap: 8px; padding: 7px 12px; }
+    .detail { padding: 4px 12px 14px; }
+    .entries { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">U.S. District Court · District of Columbia</div>
+    <h1>Court Reporter Assignments</h1>
+    <p class="sub" id="range">Loading…</p>
+  </header>
+
+  <section class="card" id="card">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="What to count">
+        <button type="button" data-mode="assignments" aria-pressed="true">Assignments</button>
+        <button type="button" data-mode="standby" aria-pressed="false">Standby</button>
+      </div>
+      <div class="seg" role="group" aria-label="Sort order">
+        <button type="button" data-sort="count" aria-pressed="true">Most first</button>
+        <button type="button" data-sort="name" aria-pressed="false">A–Z</button>
+      </div>
+    </div>
+    <div class="chips">
+      <div class="chips-head"><span>Show / hide names</span><button type="button" class="link" id="showAll">Show all</button></div>
+      <div class="chip-list" id="chips"></div>
+    </div>
+    <div class="list" id="list" role="list"></div>
+    <div class="hidden-note" id="hiddenNote" hidden></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script>
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const HIDE_KEY = "calstats.hidden";
+  const state = { mode: "assignments", sort: "count", hidden: new Set(JSON.parse(localStorage.getItem(HIDE_KEY) || "[]")), open: new Set(), data: null };
+
+  const parseDate = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+  const fmtDay = (s, opts) => parseDate(s).toLocaleDateString("en-US", opts);
+  const fmtShort = s => fmtDay(s, { month: "short", day: "numeric" });
+  const fmtLong = s => fmtDay(s, { weekday: "short", month: "short", day: "numeric" });
+
+  function save() { localStorage.setItem(HIDE_KEY, JSON.stringify([...state.hidden])); }
+
+  function render() {
+    const d = state.data;
+    const card = $("#card");
+    card.classList.toggle("mode-standby", state.mode === "standby");
+    const key = state.mode === "assignments" ? "assignments" : "standby";
+    const detailKey = state.mode === "assignments" ? "detail" : "standbyDetail";
+    const unitFor = n => (state.mode === "assignments" ? "session" : "standby session") + (n === 1 ? "" : "s");
+
+    // chips
+    const chips = $("#chips"); chips.replaceChildren();
+    [...d.reporters].sort((a, b) => a.name.localeCompare(b.name)).forEach(r => {
+      const c = el("button", "chip", r.name);
+      c.type = "button";
+      c.setAttribute("aria-pressed", String(!state.hidden.has(r.name)));
+      c.title = state.hidden.has(r.name) ? "Show " + r.name : "Hide " + r.name;
+      c.onclick = () => { state.hidden.has(r.name) ? state.hidden.delete(r.name) : state.hidden.add(r.name); save(); render(); };
+      chips.append(c);
+    });
+
+    // rows
+    let rows = d.reporters.filter(r => !state.hidden.has(r.name));
+    rows.sort(state.sort === "name"
+      ? (a, b) => a.name.localeCompare(b.name)
+      : (a, b) => b[key] - a[key] || a.name.localeCompare(b.name));
+    const max = Math.max(1, ...d.reporters.map(r => r[key]));
+    const list = $("#list"); list.replaceChildren();
+    if (!rows.length) list.append(el("div", "empty", "All names are hidden. Use “Show all” to bring them back."));
+
+    rows.forEach(r => {
+      const v = r[key];
+      const row = el("div", "row" + (v ? "" : " zero"));
+      row.setAttribute("role", "listitem");
+      row.tabIndex = 0;
+      row.setAttribute("aria-expanded", String(state.open.has(r.name)));
+      row.setAttribute("aria-label", `${r.name}: ${v} ${unitFor(v)}`);
+      const track = el("div", "track");
+      const bar = el("div", "bar"); bar.style.width = (v / max * 100) + "%";
+      track.append(bar);
+      row.append(el("div", "name", r.name), track, el("div", "val", String(v)), el("div", "caret", "›"));
+      row.addEventListener("pointermove", e => showTip(e, v, `${unitFor(v)} · ${r.name}`));
+      row.addEventListener("pointerleave", hideTip);
+      const toggle = () => { state.open.has(r.name) ? state.open.delete(r.name) : state.open.add(r.name); render(); };
+      row.onclick = toggle;
+      row.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } };
+      list.append(row);
+
+      const det = el("div", "detail" + (state.open.has(r.name) ? " open" : ""));
+      if (state.open.has(r.name)) det.append(...detail(r[detailKey], d));
+      list.append(det);
+    });
+
+    const hn = $("#hiddenNote");
+    hn.hidden = state.hidden.size === 0;
+    hn.textContent = state.hidden.size ? `Hidden on this device: ${[...state.hidden].sort().join(", ")}` : "";
+  }
+
+  function detail(entries, d) {
+    const have = new Set(entries.map(e => e.date + e.session));
+    const days = el("div", "days");
+    d.days.forEach(day => {
+      const col = el("div", "day");
+      col.append(el("div", null, fmtDay(day.date, { weekday: "short" })), el("div", null, fmtDay(day.date, { month: "numeric", day: "numeric" })));
+      const slots = el("div", "slots");
+      ["AM", "PM"].forEach(s => {
+        const cell = el("div", "slot" + (!day.file ? " nocal" : have.has(day.date + s) ? " on" : ""));
+        cell.title = `${fmtLong(day.date)} ${s}: ` + (!day.file ? "no calendar" : have.has(day.date + s) ? "yes" : "—");
+        slots.append(cell);
+      });
+      col.append(slots);
+      days.append(col);
+    });
+    const legend = el("p", "legend-mini", "Each day: top square = morning, bottom = afternoon.");
+    const ul = el("ul", "entries");
+    const byDate = {};
+    entries.forEach(e => (byDate[e.date] ||= []).push(e));
+    Object.keys(byDate).sort().forEach(date => {
+      const li = el("li");
+      li.append(el("b", null, fmtLong(date)), document.createTextNode("  " +
+        byDate[date].sort((a, b) => a.session.localeCompare(b.session))
+          .map(e => e.judge && e.judge !== "—" ? `${e.session} ${e.judge}` : e.session).join(" · ")));
+      ul.append(li);
+    });
+    if (!entries.length) ul.append(el("li", null, "None in this period."));
+    return [days, legend, ul];
+  }
+
+  const tip = $("#tip");
+  function showTip(e, v, label) {
+    tip.replaceChildren(el("b", null, String(v)), document.createTextNode(" " + label));
+    tip.style.opacity = 1;
+    const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+    tip.style.left = x + "px"; tip.style.top = (e.clientY + 16) + "px";
+  }
+  function hideTip() { tip.style.opacity = 0; }
+
+  document.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
+    state.mode = b.dataset.mode;
+    document.querySelectorAll("[data-mode]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    render();
+  });
+  document.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
+    state.sort = b.dataset.sort;
+    document.querySelectorAll("[data-sort]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    render();
+  });
+  $("#showAll").onclick = () => { state.hidden.clear(); save(); render(); };
+
+  function header(d) {
+    const first = d.days[0].date, last = d.days[d.days.length - 1].date;
+    const gen = new Date(d.generated);
+    const range = $("#range"); range.replaceChildren();
+    const s = el("strong", null, `${fmtShort(first)} – ${fmtLong(last)}`);
+    range.append("Last 10 business days, ", s, `. Updated ${gen.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })} at ${gen.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}.`);
+
+    const foot = $("#foot"); foot.replaceChildren();
+    foot.append(el("p", null, "Assignments: one point for each morning and each afternoon a reporter covers a judge, their own or another. " +
+      "A job listed in both the judge's row and the reporter's row counts once. Standby is counted separately and is not included in assignments. " +
+      "Weekends and federal holidays are skipped. Click a name for the day-by-day breakdown."));
+    if (d.holidaysSkipped.length)
+      foot.append(el("p", null, "Holidays skipped: " + d.holidaysSkipped.map(h => `${h.name} (${fmtShort(h.date)})`).join(", ") + "."));
+    const missing = d.days.filter(x => !x.file);
+    if (missing.length)
+      foot.append(el("p", "warn", "No calendar was found for " + missing.map(x => fmtLong(x.date)).join(", ") + ", so those days count as zero."));
+  }
+
+  fetch("data.json", { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => { state.data = d; header(d); render(); })
+    .catch(() => { $("#range").textContent = "The numbers could not be loaded right now. Please try again later."; });
+})();
+</script>
+</body>
+</html>

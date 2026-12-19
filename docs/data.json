@@ -1,0 +1,1176 @@
+{
+ "generated": "2026-12-18T19:02",
+ "through": "2026-12-17",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "file": "2026-12-04\\120426_Calendar.pdf"
+  },
+  {
+   "date": "2026-12-07",
+   "file": "2026-12-07\\120726_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-08",
+   "file": "2026-12-08\\120826_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-09",
+   "file": "2026-12-09\\120926_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "2026-12-10\\121026_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-11",
+   "file": "2026-12-11\\121126_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "2026-12-14\\121426_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "file": "2026-12-15\\121526_Calendar_Amended.pdf"
+  },
+  {
+   "date": "2026-12-16",
+   "file": "2026-12-16\\121626_Calendar.pdf"
+  },
+  {
+   "date": "2026-12-17",
+   "file": "2026-12-17\\121726_Calendar.pdf"
+  }
+ ],
+ "holidaysSkipped": [],
+ "reporters": [
+  {
+   "name": "Bill",
+   "assignments": 13,
+   "standby": 0,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Mehta"
+    }
+   ],
+   "standbyDetail": []
+  },
+  {
+   "name": "Bryan",
+   "assignments": 17,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Sullivan"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Sullivan"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Sullivan"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Bates"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Leon"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Kelly"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-09",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Christine",
+   "assignments": 11,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-07",
+     "session": "PM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Cobb, Reyes"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Reyes"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Reyes"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-11",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Jan",
+   "assignments": 13,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Sullivan"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Jeff",
+   "assignments": 14,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Cooper"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Cobb, Leon"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Kotelly"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "PM",
+     "judge": "Kotelly"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "AliKhan"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "AliKhan"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-08",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Lisa E.",
+   "assignments": 14,
+   "standby": 2,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "McFadden"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-15",
+     "session": "AM"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Lisa M.",
+   "assignments": 5,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Bates"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Cooper"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Cooper"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-14",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Liz",
+   "assignments": 13,
+   "standby": 0,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Howell"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Sooknanan"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Kotelly"
+    }
+   ],
+   "standbyDetail": []
+  },
+  {
+   "name": "Lorraine",
+   "assignments": 11,
+   "standby": 2,
+   "detail": [
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Cooper"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Cooper"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Nichols"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Chutkan"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Nichols"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Nichols"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Nichols"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Nichols"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-04",
+     "session": "PM"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Rebecca",
+   "assignments": 9,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Chutkan"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Chutkan"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Leon"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-11",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Sara",
+   "assignments": 14,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Sharbaugh"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Bates"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Sullivan"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Sullivan"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Sullivan"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-08",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Sherry",
+   "assignments": 4,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "AM",
+     "judge": "Kelly"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Moss"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-14",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Sonja",
+   "assignments": 10,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "PM",
+     "judge": "Ali"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-07",
+     "session": "AM"
+    }
+   ]
+  },
+  {
+   "name": "Stacy",
+   "assignments": 10,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "PM",
+     "judge": "Cobb, Walton"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Cobb"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Leon"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Cobb"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "PM",
+     "judge": "Cobb"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Cobb"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Howell"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-16",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Tammy",
+   "assignments": 14,
+   "standby": 1,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Friedman"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "PM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "PM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Chutkan"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "PM",
+     "judge": "Chutkan"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Walton"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "PM",
+     "judge": "Moss"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Boasberg"
+    }
+   ],
+   "standbyDetail": [
+    {
+     "date": "2026-12-15",
+     "session": "PM"
+    }
+   ]
+  },
+  {
+   "name": "Tim",
+   "assignments": 13,
+   "standby": 0,
+   "detail": [
+    {
+     "date": "2026-12-04",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-04",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-07",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-08",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-09",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-10",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "AM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-11",
+     "session": "PM",
+     "judge": "Contreras"
+    },
+    {
+     "date": "2026-12-14",
+     "session": "PM",
+     "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-15",
+     "session": "AM",
+     "judge": "Friedman"
+    },
+    {
+     "date": "2026-12-16",
+     "session": "AM",
+     "judge": "Howell"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "AM",
+     "judge": "Ali"
+    },
+    {
+     "date": "2026-12-17",
+     "session": "PM",
+     "judge": "Ali"
+    }
+   ],
+   "standbyDetail": []
+  }
+ ],
+ "notes": []
+}
