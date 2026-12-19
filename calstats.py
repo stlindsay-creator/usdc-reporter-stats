@@ -32,8 +32,9 @@ OUT = Path(__file__).resolve().parent / "docs" / "data.json"
 BUSINESS_DAYS = 10
 CUTOFF = dt.time(20, 30)
 JUDGES: set[str] = set()
+MISDATED: list[str] = []
 
-CAL_NAME = re.compile(r"^\d{6}(\d{2})?_Calendar.*\.pdf$", re.I)
+CAL_NAME = re.compile(r"^(\d{6}(\d{2})?_Calendar.*|Calendar_\d{6}(\d{2})?.*)\.pdf$", re.I)
 TIME = re.compile(r"^\d{1,2}:\d{2}$")
 DATE_LINE = re.compile(r"Day/Date:\s*\w+\s+([A-Z][a-z]+ \d{1,2}, \d{4})")
 CONTINUED = re.compile(r"<-+")
@@ -300,6 +301,23 @@ def find_calendars(root):
         amended = "amend" in p.name.lower()
         rank = (amended, mtime)
         d = cal["date"]
+        # The typed date, the file name and the date folder usually agree. When they don't
+        # (a stale typed date, a file dropped in the wrong folder), go with the majority.
+        votes = [d]
+        f = re.search(r"(\d{2})(\d{2})(\d{4}|\d{2})(?!\d)", p.name)
+        if f:
+            y = int(f.group(3))
+            try:
+                votes.append(dt.date(y + 2000 if y < 100 else y, int(f.group(1)), int(f.group(2))))
+            except ValueError:
+                pass
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.parent.name):
+            votes.append(dt.date.fromisoformat(p.parent.name))
+        pick = max(votes, key=lambda v: (votes.count(v), v == votes[1] if len(votes) > 1 else False))
+        if any(v != pick for v in votes):
+            MISDATED.append((pick, f"{p.relative_to(root)}: dates disagree "
+                                   f"({', '.join(f'{v:%b %d}' for v in votes)}); used {pick:%b %d}"))
+            d = cal["date"] = pick
         if d not in best or rank > best[d][0]:
             best[d] = (rank, p, cal)
     return {d: (p, cal) for d, (_, p, cal) in best.items()}
@@ -330,7 +348,8 @@ def main(argv):
             if j:
                 JUDGES.add(j)
 
-    problems = []
+    window = {d.isoformat() for d in days}
+    problems = [m for d, m in MISDATED if d.isoformat() in window]
     assign = defaultdict(list)
     standby = defaultdict(list)
     day_info = []

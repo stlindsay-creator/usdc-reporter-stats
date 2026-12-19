@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:02",
+ "generated": "2026-12-18T19:06",
  "through": "2026-12-17",
  "days": [
   {
@@ -1172,5 +1172,7 @@
    "standbyDetail": []
   }
  ],
- "notes": []
+ "notes": [
+  "2026-12-14\\121426_Calendar.pdf: dates disagree (Dec 13, Dec 14, Dec 14); used Dec 14"
+ ]
 }
