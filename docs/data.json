@@ -1,11 +1,7 @@
 {
- "generated": "2026-12-21T20:10",
- "through": "2026-12-21",
+ "generated": "2026-12-22T20:10",
+ "through": "2026-12-22",
  "days": [
-  {
-   "date": "2026-12-08",
-   "file": "2026-12-08\\120826_Calendar_Amended.pdf"
-  },
   {
    "date": "2026-12-09",
    "file": "2026-12-09\\120926_Calendar_Amended.pdf"
@@ -41,6 +37,10 @@
   {
    "date": "2026-12-21",
    "file": "2026-12-21\\122126_Calendar.pdf"
+  },
+  {
+   "date": "2026-12-22",
+   "file": "2026-12-22\\122226_Calendar_Amended.pdf"
   }
  ],
  "holidaysSkipped": [],
@@ -48,13 +48,8 @@
   {
    "name": "Bill",
    "assignments": 14,
-   "standby": 0,
+   "standby": 1,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Mehta"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -119,25 +114,25 @@
      "date": "2026-12-21",
      "session": "PM",
      "judge": "Mehta"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "Mehta"
     }
    ],
-   "standbyDetail": []
+   "standbyDetail": [
+    {
+     "date": "2026-12-22",
+     "session": "PM"
+    }
+   ]
   },
   {
    "name": "Bryan",
-   "assignments": 14,
+   "assignments": 12,
    "standby": 2,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Sullivan"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Sullivan"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -212,19 +207,9 @@
   },
   {
    "name": "Christine",
-   "assignments": 10,
+   "assignments": 8,
    "standby": 2,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Reyes"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Reyes"
-    },
     {
      "date": "2026-12-09",
      "session": "PM",
@@ -282,11 +267,6 @@
    "assignments": 13,
    "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Jackson"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -346,6 +326,11 @@
      "date": "2026-12-21",
      "session": "AM",
      "judge": "Jackson"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "Jackson"
     }
    ],
    "standbyDetail": []
@@ -353,13 +338,8 @@
   {
    "name": "Jeff",
    "assignments": 14,
-   "standby": 1,
+   "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "AliKhan"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -424,30 +404,20 @@
      "date": "2026-12-21",
      "session": "PM",
      "judge": "Leon"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "AliKhan"
     }
    ],
-   "standbyDetail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM"
-    }
-   ]
+   "standbyDetail": []
   },
   {
    "name": "Lisa E.",
-   "assignments": 13,
+   "assignments": 12,
    "standby": 2,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "McFadden"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "McFadden"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -501,6 +471,11 @@
     {
      "date": "2026-12-21",
      "session": "PM",
+     "judge": "McFadden"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
      "judge": "McFadden"
     }
    ],
@@ -560,19 +535,9 @@
   },
   {
    "name": "Liz",
-   "assignments": 13,
+   "assignments": 12,
    "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Sooknanan"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Jackson"
-    },
     {
      "date": "2026-12-09",
      "session": "PM",
@@ -627,25 +592,20 @@
      "date": "2026-12-21",
      "session": "AM",
      "judge": "Walton"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "Walton"
     }
    ],
    "standbyDetail": []
   },
   {
    "name": "Lorraine",
-   "assignments": 11,
+   "assignments": 9,
    "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Cooper"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Cooper"
-    },
     {
      "date": "2026-12-09",
      "session": "PM",
@@ -700,11 +660,6 @@
    "standby": 1,
    "detail": [
     {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Mehta"
-    },
-    {
      "date": "2026-12-09",
      "session": "PM",
      "judge": "Mehta"
@@ -748,6 +703,11 @@
      "date": "2026-12-21",
      "session": "AM",
      "judge": "Boasberg"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "Cooper"
     }
    ],
    "standbyDetail": [
@@ -760,13 +720,8 @@
   {
    "name": "Sara",
    "assignments": 14,
-   "standby": 1,
+   "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Friedrich"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -831,14 +786,14 @@
      "date": "2026-12-18",
      "session": "PM",
      "judge": "Friedrich"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM",
+     "judge": "Friedrich"
     }
    ],
-   "standbyDetail": [
-    {
-     "date": "2026-12-08",
-     "session": "PM"
-    }
-   ]
+   "standbyDetail": []
   },
   {
    "name": "Sherry",
@@ -880,19 +835,9 @@
   },
   {
    "name": "Sonja",
-   "assignments": 8,
+   "assignments": 6,
    "standby": 0,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Ali"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Ali"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -928,19 +873,9 @@
   },
   {
    "name": "Stacy",
-   "assignments": 8,
+   "assignments": 6,
    "standby": 1,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Cobb"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Contreras"
-    },
     {
      "date": "2026-12-09",
      "session": "PM",
@@ -981,19 +916,9 @@
   },
   {
    "name": "Tammy",
-   "assignments": 14,
-   "standby": 1,
+   "assignments": 12,
+   "standby": 2,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Friedman"
-    },
-    {
-     "date": "2026-12-08",
-     "session": "PM",
-     "judge": "Boasberg"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
@@ -1059,19 +984,18 @@
     {
      "date": "2026-12-15",
      "session": "PM"
+    },
+    {
+     "date": "2026-12-22",
+     "session": "AM"
     }
    ]
   },
   {
    "name": "Tim",
-   "assignments": 11,
+   "assignments": 10,
    "standby": 2,
    "detail": [
-    {
-     "date": "2026-12-08",
-     "session": "AM",
-     "judge": "Contreras"
-    },
     {
      "date": "2026-12-09",
      "session": "AM",
