@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T20:10",
- "through": "2026-12-24",
+ "generated": "2026-12-25T20:10",
+ "through": "2026-12-25",
  "days": [
   {
    "date": "2026-12-11",
@@ -43,7 +43,12 @@
    "file": null
   }
  ],
- "holidaysSkipped": [],
+ "holidaysSkipped": [
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  }
+ ],
  "reporters": [
   {
    "name": "Bill",
