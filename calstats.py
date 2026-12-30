@@ -13,8 +13,9 @@ Rules (agreed with Sherry, 2026-12-18):
     gets the afternoon point.
   * "***", "Unavailable", "Standby" and blanks earn nothing.
   * Standby is tallied separately from the header (AM Standby / PM Standby).
-  * Window: the last 10 business days (no weekends, no federal holidays), up to and
-    including today once it is past 8:10 pm, otherwise up to yesterday.
+  * Window: 10 business days (no weekends, no federal holidays), ending with the next
+    business day if its calendar is already posted, else today if today's is posted,
+    else today once it is past 8:10 pm, otherwise yesterday.
 """
 from __future__ import annotations
 
@@ -96,6 +97,19 @@ def business_window(end, n=BUSINESS_DAYS):
                 days.append(d)
         d -= dt.timedelta(days=1)
     return sorted(days), sorted(skipped)
+
+
+def window_end(now, posted):
+    """Last day to count; posted holds the dates that have a calendar."""
+    today = now.date()
+    hol = holidays_around(today)
+    nxt = today + dt.timedelta(days=1)
+    while nxt.weekday() >= 5 or nxt in hol:
+        nxt += dt.timedelta(days=1)
+    for d in (nxt, today):
+        if d in posted:
+            return d
+    return today if now.time() >= CUTOFF else today - dt.timedelta(days=1)
 
 
 # ---------------------------------------------------------------- PDF parsing
@@ -325,13 +339,10 @@ def find_calendars(root):
 
 def main(argv):
     now = dt.datetime.now()
-    end = now.date() if now.time() >= CUTOFF else now.date() - dt.timedelta(days=1)
-    if len(argv) > 1:
-        end = dt.date.fromisoformat(argv[1])
+    cals = find_calendars(CAL_ROOT)
+    end = dt.date.fromisoformat(argv[1]) if len(argv) > 1 else window_end(now, cals)
     n = int(argv[2]) if len(argv) > 2 else BUSINESS_DAYS
     days, skipped_holidays = business_window(end, n)
-
-    cals = find_calendars(CAL_ROOT)
 
     # reporters = everyone after a "/" in a row label, or on standby, anywhere recent
     reporters = set()
